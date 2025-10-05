@@ -42,7 +42,7 @@ const Home = () => {
           </Box>
           <Box color='#fff' alignItems='center' display='flex' flexDirection='column' mt={{ base: 5, md: 0 }} >
             <WorkspacePremium sx={{ fontSize: 50 }} color='inherit' />
-            <Text mt={3} fontSize={20} fontWeight={600} color='inherit' >Clothify Quality Assurance</Text>
+            <Text mt={3} fontSize={20} fontWeight={600} color='inherit' >Clothing Quality Assurance</Text>
           </Box>
         </Container>
       </Box>
